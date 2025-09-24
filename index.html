@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>It-incubator precourse</title>
+</head>
+<body>
+    <!-- ЗАДАНИЕ -->
+    <!-- Необходимо создать html-элементы там, где это нужно, в соответствии с правилами семантической разметки -->
+    <!-- ⚠️ Атрибут data-cy удалять нельзя! Он учавствует в проверке. Если его удалить, тесты не пройдут. -->
+
+    <header>
+        <span>IT-INCUBATOR</span>
+    </header>
+
+    <section data-cy="hw1-section-main-pre">
+        <div>
+            <h1>Марина Мурашка</h1>
+            <p>
+                На данный момент обучаюсь в IT-INCUBATOR. Учу английский язык и немного литовский. Большую часть времени посвящаю семье. Люблю прогулки, море и хорошее общение.
+            </p>
+            <img src="./images/image-1.png" alt="see">
+        </div>
+        <!-- 1) В этом разделе создай 3 дочерних элемента: -->
+        <!-- a) Заголовок первого уровня со своим ФИО -->
+        <!-- b) Несколько строк о себе: где учишься или работаешь, хобби, увлечения. Используй тег для абзаца. Длина строки должна быть больше 50-ти симвов (пробелы и др знаки припинания тоже считаются символом)
+        c) Фото (или любую картинку из интернета). Не забудь добавить описание на случай, если изображение не загрузится -->
+    </section>
+    <section data-cy="hw1-section-about-pre">
+        <div>
+            <select name="city" id="city">
+                <option value="Minsk">Minsk</option>
+                <option selected value="Vilnius">Vilnius</option>
+                <option value="Barcelona">Barcelona</option>
+            </select>
+        </div>
+        <!-- 2) В этом разделе создай выпадающий список с разными городами (не меньше 3-х). Свой город сделай вторым в этом списке. С помощью специального атрибута, сделай так, чтобы твой город всегда был выбранным по умолчанию  -->
+        <div data-cy="hw1-unordered-list-box-pre">
+            <div>
+                <h2>Любимые книги</h2>
+            </div>
+            <div>
+                <ul>
+                    <li>Выбор</li>
+                    <li>Дар</li>
+                    <li>Три товарища</li>
+                </ul>
+            </div>
+            <!-- 3) В этом разделе создай 2 дочерних элемента: -->
+            <!-- a) Заголовок 2-го уровня (любимые книги/фильмы/блюда/страны... и т.п.) -->
+            <!-- b) Маркированный список. В списке должно быть не менее 3-х элементов -->
+        </div>
+        <div data-cy="hw1-ordered-list-box-pre">
+            <div>
+                <h2>Любимые фильмы</h2>
+            </div>
+            <div>
+                <ol>
+                    <li>Бюро легенд</li>
+                    <li>Семь жизней</li>
+                    <li>Тайна Коко</li>
+                </ol>
+            </div>
+            <!-- 3) В этом разделе создай 2 дочерних элемента: -->
+            <!-- a) Заголовок 2-го уровня с другим названием (любимые книги/фильмы/блюда/страны... и т.п.) -->
+            <!-- b) Нумерованный (упорядоченный) список. В списке должно быть не менее 3-х элементов -->
+        </div>
+        <div data-cy="hw1-skills-box-pre">
+            <h2>Мои скиллы</h2>
+            <fieldset>
+                <legend>HTML</legend>
+                <label>
+                    <input type="checkbox" name="Семантика.Теги" value="HTML" checked>
+                    Семантика.Теги
+                </label>
+                <label>
+                    <input type="checkbox" name="Форматы изображений" value="HTML" checked>
+                    Форматы изображений
+                </label>
+                <label>
+                    <input type="checkbox" name="Формы" value="HTML" checked>
+                    Формы
+                </label> <label>
+                <input type="checkbox" name="Списки" value="HTML" checked>
+                Списки
+            </label>
+                <label>
+                <input type="checkbox" name="Счетчики" value="HTML">
+                Счетчикики
+            </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>CSS</legend>
+                <label>
+                    <input type="checkbox" name="Каскадность" value="HTML">
+                    Каскадность
+                </label>
+                <label>
+                    <input type="checkbox" name="Размеры элементов" value="HTML" checked>
+                    Размеры элементов
+                </label>
+                <label>
+                    <input type="checkbox" name="Отступы" value="HTML" >
+                    Отступы
+                </label> <label>
+                <input type="checkbox" name="Цвета" value="HTML" checked>
+                Цвета
+            </label>
+                <label>
+                    <input type="checkbox" name="Границы" value="HTML">
+                    Границы
+                </label>
+                <label>
+                <input type="checkbox" name="Тень" value="HTML">
+                Тень
+            </label>
+            </fieldset>
+            <fieldset>
+                <legend>JS</legend>
+                <label>
+                    <input type="checkbox" name="Интерактивность" value="HTML">
+                    Интерактивность
+                </label>
+                <label>
+                    <input type="checkbox" name="Динамический контент" value="HTML">
+                    Динамический контент
+                </label>
+                <label>
+                    <input type="checkbox" name="Сложные компоненты" value="HTML" >
+                    Сложные компоненты
+                </label> <label>
+                <input type="checkbox" name="Анимация и переходы" value="HTML">
+                Анимация и переходы
+            </label>
+                <label>
+                    <input type="checkbox" name="Взаимодействие с сервером" value="HTML">
+                    Взаимодействие с сервером
+                </label>
+            </fieldset>
+            <!-- 4) Здесь создай несколько чекбоксов с подписью (не меньше 3-х). 
+                - В подписи укажи названия любых тем по верстке (все, что знаешь или слышал). 
+                - Каждый чекбокс должен быть связан со своей подписью. Для этого чекбокс должен находиться в элементе для подписи
+                - Отметь "галочкой" (с помощью специального атрибута) темы, которые ты уже знаешь. -->
+        </div>
+        <div>
+               <input type="text" name="skill" placeholder="Новый скилл">
+            <button type="submit">Submit </button>
+        </div>
+        <hr>
+        <!-- 5) Создай здесь однострочное поле для ввода текста с подсказкой "Новый скилл", которая исчезает, когда начинаешь что-то печатать (для подсказки есть специальный атрибут) -->
+        <!-- 6) Создай здесь кнопку “Добавить” -->
+        <!-- 7) Добавь горизонтальную линию (для этого есть специальный тег) -->
+        <table data-cy="hw-about-table-pre"></table>
+            <table border="1">
+                <tr>
+                    <th>п/п</th>
+                    <th>Наименование</th>
+                    <th>Количество</th>
+                </tr>
+                <tr>
+                    <th>1</th>
+                    <td>Бананы</td>
+                    <td>4</td>
+                </tr>
+                <tr>
+                    <th>2</th>
+                    <td>Груши</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <th>3</th>
+                    <td>Яблоки</td>
+                    <td>3</td>
+                </tr>
+                <tr>
+                    <th colspan="2">Итого</th>
+                    <td>9</td>
+                </tr>
+            <!-- 8) В таблице сделай 5 строк и 3 столбца. 
+                        - В первой строке ячейки заголовков, в остальных обычные ячейки
+                        - Добавь границы для всей таблицы с помощью специального атрибута border="". Он устарел, но работает
+                        - В последнем ряду первая ячейка должна занимать 2 столбца (как должно выглядеть - смотри образец). Таблицу можно заполнять любыми данными -->
+        </table>
+
+    </section>
+    <footer data-cy="hw-footer-pre">
+        <div>
+<a href="https://it-incubator.io/">IT-incubator</a>
+        </div>
+        <!-- 9) Создай здесь ссылку на наш сайт https://it-incubator.io/ (текст ссылки должен быть it-incubator) -->
+    </footer>
+</body>
+</html>
